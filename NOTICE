@@ -1,0 +1,13 @@
+NOTICE
+
+This project depends on external software which is not distributed with this repository.
+
+Users are responsible for obtaining the following components from their official sources:
+
+* https://akiyuki.boy.jp/old/t98next/download.html
+* https://github.com/hikaen2/ttf-pc9800
+* https://github.com/ryanoasis/nerd-fonts
+
+Each component is subject to its own license. Please refer to the official documentation of each project for license details.
+
+This project does not redistribute any third-party software.
