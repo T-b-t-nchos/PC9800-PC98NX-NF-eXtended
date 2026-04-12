@@ -44,6 +44,26 @@ chmod +x ./run.sh
 
 bsがついているフォントは、"\\" (U+005C)にバックスラッシュが割り当てられているフォントです。
 
+## 設定例
+### WezTerm
+```lua
+local wezterm = require 'wezterm'
+local config = wezterm.config_builder()
+
+config.font_size = 12.0
+config.font = wezterm.font('PC98NXbs')
+config.font_rules = {
+    {
+        intensity = "Bold",
+        font = wezterm.font("PC98NXbs", { weight = "Bold" }),
+    },
+    {
+        italic = true,
+        font = wezterm.font("PC98NXbs"),
+    },
+}
+```
+
 ## ライセンス/使用するソフトウェア など
 - PC-9800 は、日本電気株式会社の登録商標です。
 - PC-98NX は、日本電気株式会社の登録商標です。
