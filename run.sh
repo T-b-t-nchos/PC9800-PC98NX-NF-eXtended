@@ -1,7 +1,12 @@
 #!/bin/bash
 
 sudo apt install git make ruby fontforge-nox potrace bdfresize fonttools python3 python3-venv
-pip install fonttools --break-system-packages
+
+python3 -m venv .venv
+source .venv/bin/activate
+
+python -m pip install --upgrade pip
+python -m pip install fonttools
 
 cd ./bin/
 git clone https://github.com/hikaen2/ttf-pc9800.git
@@ -58,4 +63,6 @@ PY
 
 cd ../
 rm temp/*
-# pip uninstall fonttools --break-system-packages -y
+
+deactivate
+rm -rd .venv
