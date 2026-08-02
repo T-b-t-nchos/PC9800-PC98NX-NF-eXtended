@@ -1,13 +1,39 @@
-NOTICE
+NOTICE (English)
 
-This project depends on external software which is not distributed with this repository.
+This repository depends on multiple external projects.
 
-Users are responsible for obtaining the following components from their official sources:
+The following software is not distributed with this repository.
+It is automatically downloaded from the official sources and used by the provided scripts.
+
+* ttf-pc9800 (MIT License)
+  https://github.com/hikaen2/ttf-pc9800
+* Nerd Fonts font-patcher (MIT License)
+  https://github.com/ryanoasis/nerd-fonts
+
+Additionally, users must obtain and use ROMMAKE (or a compatible tool) themselves.
+ROMMAKE is available from:
+* https://akiyuki.boy.jp/old/t98next/download.html
+
+Each project is licensed under its own terms. Please refer to the respective project's documentation for license details.
+
+-------------------------------------------------------------------------------
+
+NOTICE (Japanese)
+
+このリポジトリは、複数の外部プロジェクトに依存しています。
+
+以下のソフトウェアは、このリポジトリには含まれていません。
+提供されているスクリプトによって、公式配布元から自動的にダウンロードされ、使用されます。
+
+* ttf-pc9800 (MIT License)
+  https://github.com/hikaen2/ttf-pc9800
+* Nerd Fonts font-patcher (MIT License)
+  https://github.com/ryanoasis/nerd-fonts
+
+また、ユーザーは ROMMAKE（または互換性のあるツール）を各自で入手し、使用する必要があります。
+ROMMAKE は以下から入手できます。
 
 * https://akiyuki.boy.jp/old/t98next/download.html
-* https://github.com/hikaen2/ttf-pc9800
-* https://github.com/ryanoasis/nerd-fonts
 
-Each component is subject to its own license. Please refer to the official documentation of each project for license details.
+各プロジェクトには、それぞれ独自のライセンスが適用されます。ライセンスの詳細については、各プロジェクトの公式ドキュメントをご確認ください。
 
-This project does not redistribute any third-party software.
