@@ -1,6 +1,6 @@
 #!/bin/bash
 
-sudo apt install git make ruby fontforge-nox potrace bdfresize fonttools
+sudo apt install git make ruby fontforge-nox potrace bdfresize fonttools python3 python3-venv
 pip install fonttools --break-system-packages
 
 cd ./bin/
