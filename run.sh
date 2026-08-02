@@ -12,6 +12,7 @@ cd ./bin/
 git clone https://github.com/hikaen2/ttf-pc9800.git
 cd ./ttf-pc9800
 cp ../../rom/FONT.ROM data/FONT.ROM
+sed -i 's/0x005C\t0x005C/0x00FC\t0x005C/' data/EXT.TXT
 make
 mv dist/pc-9800-regular.ttf ../../temp/pc-9800-regular-bs.ttf
 mv dist/pc-9800-bold.ttf ../../temp/pc-9800-bold-bs.ttf
@@ -19,6 +20,7 @@ sed -i 's/0x00FC\t0x005C/0x005C\t0x005C/' data/EXT.TXT
 make
 mv dist/pc-9800-regular.ttf ../../temp/pc-9800-regular.ttf
 mv dist/pc-9800-bold.ttf ../../temp/pc-9800-bold.ttf
+sed -i 's/0x005C\t0x005C/0x00FC\t0x005C/' data/EXT.TXT
 
 cd ../
 
